@@ -80,3 +80,9 @@ Source, binaries and the update guide are in [Plinky4x-Firmware](https://github.
 ## Credits
 
 Plinky was designed by [mmalex](https://github.com/plinkysynth/plinky_public). Plinky4x is derived from the Plinky hardware and firmware and is a separate product from the original Plinky; please do not contact the Plinky team for support with it. The Plinky logo and graphic design are licensed under CC BY-SA 4.0, and the original Plinky hardware under CERN-OHL-P v2.
+
+## License
+
+The Plinky4x hardware files in this repository are released under CERN-OHL-P v2, the same licence as the original Plinky hardware. See [`LICENSE`](LICENSE). The Plinky logo and graphic design remain under CC BY-SA 4.0.
+
+Copyright © 2026 FREEPOET.
