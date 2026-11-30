@@ -4,6 +4,12 @@ Plinky4x is FREEPOET's large-format version of the [Plinky](https://github.com/p
 
 This repository holds the hardware production files. The firmware lives in its own repository, [FreepoetOfficial/Plinky4x-Firmware](https://github.com/FreepoetOfficial/Plinky4x-Firmware).
 
+## Where to buy
+
+Available from the FREEPOET store:
+
+- [Plinky 4X](https://freepoet.co.uk/products/plinky-4x)
+
 ## Repository layout
 
 ```
